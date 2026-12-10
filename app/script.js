@@ -2,7 +2,7 @@
 
 // The version shown in the footer. Later, the release pipeline will set this
 // so we can see which release is running in each environment.
-document.getElementById("version").textContent = "1.0.0";
+document.getElementById("version").textContent = "2.0.0";
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Mobile menu
