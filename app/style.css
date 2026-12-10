@@ -83,11 +83,11 @@ p { margin: 0 0 14px; }
 
 .hero-visual { position: relative; display: flex; align-items: center; justify-content: center; }
 .ring {
-  width: min(340px, 80vw);
+  width: min(280px, 68vw);
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 14px solid var(--accent);
-  padding: 14px;
+  border: 11px solid var(--accent);
+  padding: 11px;
   box-shadow: 0 0 0 6px rgba(138, 10, 1, 0.55), 0 0 80px rgba(181, 22, 14, 0.4);
 }
 .avatar {
@@ -103,9 +103,6 @@ p { margin: 0 0 14px; }
 }
 .initials { font-size: 5rem; font-weight: 800; color: var(--accent-text); letter-spacing: 2px; }
 .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.bracket { position: absolute; font-size: 4rem; color: var(--accent-text); opacity: 0.5; font-weight: 300; }
-.bracket.left { left: 0; top: 18%; }
-.bracket.right { right: 0; bottom: 14%; }
 
 /* Buttons */
 .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
@@ -119,8 +116,20 @@ p { margin: 0 0 14px; }
   text-decoration: none;
   color: var(--text);
 }
-.btn.primary { background: var(--accent); color: #ffffff; }
-.btn.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.btn.primary {
+  background: linear-gradient(135deg, #d11c12, var(--accent-dark));
+  color: #ffffff;
+  padding: 15px 36px;
+  border-radius: 999px;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 0 0 4px rgba(181, 22, 14, 0.25), 0 10px 28px rgba(181, 22, 14, 0.55);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 6px rgba(181, 22, 14, 0.3), 0 14px 34px rgba(181, 22, 14, 0.7);
+}
 .btn.outline:hover { background: var(--accent-soft); }
 
 /* Skills strip */
